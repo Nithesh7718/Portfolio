@@ -1,0 +1,120 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 3976 >> stream
+BT
+/F2 18 Tf
+1 0 0 1 48 752 Tm
+(NITHESH B S) Tj
+/F1 10 Tf
+1 0 0 1 48 729 Tm
+(Pollachi, Tamil Nadu, India  |  nitheshbs.it@gmail.com) Tj
+/F1 9 Tf
+1 0 0 1 48 714 Tm
+(GitHub: github.com/Nithesh7718  |  LinkedIn: linkedin.com/in/nithesh-b-s  |  LeetCode: leetcode.com/u/Nithesh7718) Tj
+/F2 11 Tf
+1 0 0 1 48 692 Tm
+(ACADEMIC & RESEARCH PROFILE) Tj
+/F1 9.5 Tf
+1 0 0 1 48 676 Tm
+(Information Technology undergraduate \(2024-2028, CGPA 8.18\) with project experience in intelligent assistants,) Tj
+/F1 9.5 Tf
+1 0 0 1 48 661.5 Tm
+(interactive learning systems, applied AI, and retrieval-augmented document intelligence. Contributor to academic) Tj
+/F1 9.5 Tf
+1 0 0 1 48 647.0 Tm
+(team projects with associated research publications and Indian patent application references.) Tj
+/F2 11 Tf
+1 0 0 1 48 624.5 Tm
+(EDUCATION) Tj
+/F1 10 Tf
+1 0 0 1 48 608.5 Tm
+(Sri Shakthi Institute of Engineering and Technology ? B.Tech Information Technology \(2024 - 2028\) | CGPA: 8.18) Tj
+/F1 10 Tf
+1 0 0 1 48 593.5 Tm
+(Nachiar Vidhyalayam Matric Higher Secondary School ? Class 12: 82.5% \(2024\) | Class 10: 89.6% \(2022\)) Tj
+/F2 11 Tf
+1 0 0 1 48 570.5 Tm
+(SELECTED TECHNICAL PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 48 554.5 Tm
+(FounderSignal \(Next.js, TypeScript, FastAPI, Python, SQLAlchemy, PostgreSQL, Docker\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 539.5 Tm
+(  Built for Gnani AI Challenge. Extracts evidence-linked commitments with Fact/Inferred/Unknown triage & HITL approval.) Tj
+/F2 10 Tf
+1 0 0 1 48 525.0 Tm
+(NER-SHIELD \(React/Next.js, TypeScript, FastAPI, Python, PostGIS, Leaflet, scikit-learn\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 510.0 Tm
+(  SIH 2026 internal selection project for road accessibility & emergency corridor rerouting across Northeast India.) Tj
+/F2 10 Tf
+1 0 0 1 48 495.5 Tm
+(The Terminal Paradox \(Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Judge0\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 480.5 Tm
+(  Coordinated & built 3-round, 3-door coding arena for IT Dept event \(13 Mar 2026\) with server-side validation.) Tj
+/F2 10 Tf
+1 0 0 1 48 466.0 Tm
+(WebEDX \(React 18, Vite, Tailwind CSS, Node.js, Express, MongoDB, Piston API\) ? Patented & Published) Tj
+/F1 9.5 Tf
+1 0 0 1 48 451.0 Tm
+(  Modular LMS with interactive HTML/CSS/JS editor, automated test checks, RBAC, and progress tracking.) Tj
+/F2 10 Tf
+1 0 0 1 48 436.5 Tm
+(EDITH-J \(Java 25, Javalin, React, SQLite, Vosk Voice Pipeline\) & DocSense \(RAG Document Intelligence\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 421.5 Tm
+(  Multimodal desktop voice assistant & RAG semantic intelligence; associated with 2 Indian patent application refs.) Tj
+/F2 10 Tf
+1 0 0 1 48 407.0 Tm
+(EDITH Calendar Automation \(n8n, Gemini, Telegram Bot API, Google Calendar, PostgreSQL, Docker\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 392.0 Tm
+(  Conversational Telegram workflow for natural-language scheduling; tested duplicate detection \(excluded 5 duplicates\).) Tj
+/F2 11 Tf
+1 0 0 1 48 369.5 Tm
+(RESEARCH PUBLICATIONS & PATENT APPLICATION REFERENCES) Tj
+/F1 9.5 Tf
+1 0 0 1 48 353.5 Tm
+(- Publications: WebEDX \(IJPREMS, Nov 2025\); EDITH \(IJEDR, May 2026\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 339.0 Tm
+(- Patent Application References: DocSense \(202641129116\), EDITH \(202541120436\), WebEDX \(202641060627\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 324.5 Tm
+(- NPTEL Cloud Computing \(IIT Kharagpur\): 93% Elite + Gold, Top 2% of 46,098 registrants \(NOC-4WR8-8KYC-9G3KD\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 310.0 Tm
+(- Awards: SIET Kalam Hackathon \(3rd Place - Phishing Detection\); SIH 2026 internal selection \(16h hackathon\)) Tj
+/F2 11 Tf
+1 0 0 1 48 287.5 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 271.5 Tm
+(Programming & Web: C, Java 25, JavaScript, TypeScript, Python, React, Next.js, HTML5, CSS3, Tailwind CSS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 257.0 Tm
+(Backend & Data: Node.js, Express, FastAPI, PostgreSQL, SQLAlchemy, MongoDB, SQLite, Supabase, Cloud Firestore) Tj
+/F1 9.5 Tf
+1 0 0 1 48 242.5 Tm
+(AI & Tools: Google Gemini, n8n, Vosk/Prisma STT, RAG Concepts, Docker, Git, GitHub Actions, Vercel, Figma) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+4424
+%%EOF

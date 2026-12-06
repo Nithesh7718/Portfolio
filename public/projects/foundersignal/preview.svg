@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" style="background:#08090c;font-family:system-ui,-apple-system,sans-serif;">
+  <defs>
+    <linearGradient id="fs-accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8ff4d" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08090c" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Window Header -->
+  <rect x="0" y="0" width="1200" height="44" fill="#0d1017" stroke="#1f2430" stroke-width="1"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="96" y="27" fill="#8b949e" font-size="13" font-family="monospace" letter-spacing="1">FOUNDERSIGNAL // EVIDENCE GRAPH &amp; COMMITMENT TRACE</text>
+  <rect x="1030" y="11" width="145" height="22" rx="11" fill="#1b2313" stroke="#d8ff4d" stroke-width="1"/>
+  <circle cx="1044" cy="22" r="4" fill="#d8ff4d"/>
+  <text x="1056" y="26" fill="#d8ff4d" font-size="11" font-family="monospace" font-weight="bold">HUMAN GATE ACTIVE</text>
+
+  <!-- Left: Audio & Transcript Stream -->
+  <rect x="30" y="70" width="370" height="575" rx="4" fill="#0f131a" stroke="#1f2533"/>
+  <text x="50" y="105" fill="#d8ff4d" font-size="12" font-family="monospace" font-weight="bold">01 // GNANI PRISMA STT STREAM</text>
+  <text x="50" y="125" fill="#6e7681" font-size="11" font-family="monospace">Session: Q4-Ops-Reconciliation.wav</text>
+
+  <!-- Waveform graphic -->
+  <path d="M 50 160 Q 70 130 90 160 T 130 160 T 170 140 T 210 180 T 250 150 T 290 170 T 330 160 T 370 160" stroke="#d8ff4d" stroke-width="2" fill="none" opacity="0.75"/>
+
+  <!-- Transcript Cards -->
+  <rect x="50" y="190" width="330" height="95" rx="3" fill="#141923" stroke="#252e3d"/>
+  <text x="65" y="214" fill="#8b949e" font-size="11" font-family="monospace">Speaker: Ops Lead · 00:14:22</text>
+  <text x="65" y="238" fill="#f2f1ec" font-size="13">"We will ship the vendor CSV import</text>
+  <text x="65" y="258" fill="#f2f1ec" font-size="13">fix by Friday 6 PM IST."</text>
+  <rect x="65" y="266" width="55" height="12" rx="2" fill="#1a2a14"/>
+  <text x="70" y="275" fill="#d8ff4d" font-size="9" font-family="monospace">94% CONF</text>
+
+  <rect x="50" y="300" width="330" height="95" rx="3" fill="#141923" stroke="#252e3d"/>
+  <text x="65" y="324" fill="#8b949e" font-size="11" font-family="monospace">Speaker: Founder · 00:29:08</text>
+  <text x="65" y="348" fill="#f2f1ec" font-size="13">"Earmark ₹1.2L for GPU credits</text>
+  <text x="65" y="368" fill="#f2f1ec" font-size="13">if usage doubles next quarter."</text>
+  <rect x="65" y="376" width="55" height="12" rx="2" fill="#2a2414"/>
+  <text x="70" y="385" fill="#ffbd2e" font-size="9" font-family="monospace">INFERRED</text>
+
+  <!-- Center & Right: Evidence Graph & Verification -->
+  <rect x="425" y="70" width="745" height="575" rx="4" fill="#0f131a" stroke="#1f2533"/>
+  <text x="455" y="105" fill="#d8ff4d" font-size="12" font-family="monospace" font-weight="bold">02 // COMMITMENT EVIDENCE GRAPH &amp; FOUNDER SIGN-OFF</text>
+
+  <!-- Big commitment detail card -->
+  <rect x="455" y="130" width="685" height="200" rx="6" fill="url(#fs-accent-grad)" stroke="#d8ff4d" stroke-width="1.5"/>
+  <rect x="475" y="150" width="85" height="24" rx="3" fill="#d8ff4d"/>
+  <text x="490" y="166" fill="#08090c" font-size="12" font-family="monospace" font-weight="bold">STATE: FACT</text>
+  <text x="575" y="167" fill="#d8ff4d" font-size="12" font-family="monospace">Confidence Score: 0.94</text>
+  <text x="475" y="205" fill="#ffffff" font-size="20" font-weight="bold">Ship vendor CSV import fix before Friday 18:00 IST</text>
+  <text x="475" y="235" fill="#c9c7be" font-size="14">Owner: Ops Lead | Verifier: Founder | Source: 00:14:22 in Q4-Ops-Reconciliation.wav</text>
+
+  <rect x="475" y="265" width="210" height="40" rx="3" fill="#d8ff4d"/>
+  <text x="505" y="290" fill="#08090c" font-size="13" font-family="monospace" font-weight="bold">FOUNDER APPROVED ✓</text>
+
+  <rect x="700" y="265" width="180" height="40" rx="3" fill="#191e28" stroke="#303848"/>
+  <text x="725" y="290" fill="#f2f1ec" font-size="13" font-family="monospace">AUDIT LOG RECORDED</text>
+
+  <!-- Triage matrix cards -->
+  <rect x="455" y="355" width="215" height="135" rx="4" fill="#141923" stroke="#252e3d"/>
+  <text x="475" y="385" fill="#d8ff4d" font-size="13" font-weight="bold">FACTS (08)</text>
+  <text x="475" y="410" fill="#8b949e" font-size="12">Explicit speaker,</text>
+  <text x="475" y="430" fill="#8b949e" font-size="12">unambiguous timeline,</text>
+  <text x="475" y="450" fill="#8b949e" font-size="12">clear deliverables.</text>
+
+  <rect x="690" y="355" width="215" height="135" rx="4" fill="#141923" stroke="#252e3d"/>
+  <text x="710" y="385" fill="#ffbd2e" font-size="13" font-weight="bold">INFERRED (03)</text>
+  <text x="710" y="410" fill="#8b949e" font-size="12">Conditional plans,</text>
+  <text x="710" y="430" fill="#8b949e" font-size="12">budget estimates,</text>
+  <text x="710" y="450" fill="#8b949e" font-size="12">contingency proposals.</text>
+
+  <rect x="925" y="355" width="215" height="135" rx="4" fill="#141923" stroke="#252e3d"/>
+  <text x="945" y="385" fill="#ff5f56" font-size="13" font-weight="bold">UNKNOWN (02)</text>
+  <text x="945" y="410" fill="#8b949e" font-size="12">Unassigned items,</text>
+  <text x="945" y="430" fill="#8b949e" font-size="12">missing deadlines,</text>
+  <text x="945" y="450" fill="#8b949e" font-size="12">queued for inquiry.</text>
+
+  <!-- Database & API footer strip -->
+  <rect x="455" y="515" width="685" height="105" rx="4" fill="#0d1117" stroke="#202636"/>
+  <text x="475" y="545" fill="#8b949e" font-size="11" font-family="monospace">STACK: FastAPI · Next.js · SQLAlchemy · PostgreSQL · Docker · Google Gemini</text>
+  <text x="475" y="575" fill="#f2f1ec" font-size="13">Multi-tenant RBAC with JWT authentication · Alembic schema migrations</text>
+  <text x="475" y="600" fill="#d8ff4d" font-size="12" font-family="monospace">Zero hallucinated commitments — every insight backed by source timestamps.</text>
+</svg>

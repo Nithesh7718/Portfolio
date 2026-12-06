@@ -1,0 +1,534 @@
+---
+import Base from '../layouts/Base.astro';
+import SplitText from '../components/SplitText.astro';
+import {
+  PROFILE,
+  STATS,
+  FLAGSHIPS,
+  WORKS,
+  CAPABILITIES,
+  CREDENTIALS,
+  PATH,
+  FAQ_ITEMS,
+  SITE,
+} from '../content';
+
+const statementWords = PROFILE.statement.split(' ');
+const kinds = ['All', 'AI & Automation', 'Full-Stack', 'Systems & Security'] as const;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: PROFILE.name,
+    url: SITE.url,
+    image: new URL(PROFILE.portrait, Astro.site || SITE.url).toString(),
+    email: `mailto:${PROFILE.email}`,
+    jobTitle: PROFILE.role,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Pollachi',
+      addressRegion: 'Tamil Nadu',
+      addressCountry: 'IN',
+    },
+    alumniOf: {
+      '@type': 'CollegeOrUniversity',
+      name: 'Sri Shakthi Institute of Engineering and Technology',
+    },
+    sameAs: [PROFILE.github, PROFILE.linkedin, PROFILE.leetcode, PROFILE.hackerrank],
+    knowsAbout: [
+      'Full-Stack Web Development',
+      'React',
+      'Next.js',
+      'TypeScript',
+      'Python',
+      'FastAPI',
+      'Node.js',
+      'PostgreSQL',
+      'MongoDB',
+      'Google Gemini',
+      'n8n Automation',
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQ_ITEMS.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a,
+      },
+    })),
+  },
+];
+---
+
+<Base
+  title="Nithesh B S — Full-Stack & AI Systems Portfolio"
+  description="Portfolio of Nithesh B S, B.Tech IT '28 full-stack and AI systems builder (Next.js, FastAPI, Gemini, PostgreSQL). Top 2% NPTEL IIT Kharagpur, 3 patents, live product traces."
+  canonicalPath="/"
+  jsonLd={jsonLd}
+>
+  <!-- 1. HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap" style="display:flex; flex-direction:column; flex:1; justify-content:space-between;">
+      <div class="hero-top-meta" data-hero-fade>
+        <div class="hero-badge">
+          <span class="hero-pulse" aria-hidden="true"></span>
+          <span>{PROFILE.availability}</span>
+        </div>
+        <div class="mono-label">
+          {PROFILE.degree} · {PROFILE.location}
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-stage">
+          <div class="hero-main-col">
+            <h1 id="hero-title" class="h-xl">
+              <span data-hero-line><span>Full-stack systems,</span></span>
+              <span data-hero-line>
+                <span>verified <em class="serif-accent">by trace.</em></span>
+              </span>
+            </h1>
+
+            <div class="hero-bottom" data-hero-fade>
+              <p class="lede">{PROFILE.heroLede}</p>
+
+              <div class="hero-actions">
+                <a href="#flagships" class="btn btn-primary">
+                  <span>Explore Flagships ↓</span>
+                </a>
+                <a href={PROFILE.resume} download="Nithesh_BS_Resume.pdf" class="btn">
+                  <span>Resume PDF</span>
+                </a>
+                <a href="#contact" class="btn">
+                  <span>Hire / Contact</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-portrait" data-hero-fade>
+            <div class="hero-portrait-bar">
+              <span class="mono-label">TRACE // {PROFILE.shortMark}</span>
+              <span class="mono-label" style="color:var(--page-accent);">ONLINE</span>
+            </div>
+            <div class="hero-portrait-media">
+              <img
+                src={PROFILE.portrait}
+                alt={PROFILE.portraitAlt}
+                width="682"
+                height="1024"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="hero-portrait-foot">
+              <span class="mono-label">{PROFILE.name}</span>
+              <span class="mono-label">SIET · {STATS[3].value} CGPA</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. STATEMENT, FOCUS PILLARS & VERIFIED TELEMETRY -->
+  <section class="section" aria-labelledby="statement-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono-label">[01] Builder Profile</span>
+        <span class="mono-label">{PROFILE.role}</span>
+      </div>
+
+      <h2 id="statement-heading" class="visually-hidden">Builder statement, engineering pillars, and verified metrics</h2>
+
+      <p class="statement-text" data-statement aria-label={PROFILE.statement}>
+        {statementWords.map((word, idx) => (
+          <>
+            <span data-scrub-word aria-hidden="true">{word}</span>{idx < statementWords.length - 1 ? ' ' : ''}
+          </>
+        ))}
+      </p>
+
+      <div class="pillars-grid" data-reveal>
+        {PROFILE.pillars.map((pillar) => (
+          <div class="pillar-card">
+            <h3>{pillar.label}</h3>
+            <p>{pillar.detail}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="stats-grid" data-reveal>
+        {STATS.map((stat) => (
+          <div class="stat-cell">
+            <p class="stat-val">{stat.value}</p>
+            <p class="stat-label">{stat.label}</p>
+            {stat.context && <p class="stat-ctx">{stat.context}</p>}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PINNED HORIZONTAL FLAGSHIP REEL -->
+  <section id="flagships" class="section reel-section" data-reel-section aria-labelledby="flagships-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono-label">[02] Flagship Traces (04)</span>
+        <span class="mono-label">Click any trace for interactive architecture demo</span>
+      </div>
+
+      <div style="margin-bottom:clamp(1.75rem, 4vw, 3rem);">
+        <SplitText
+          id="flagships-heading"
+          text="The ones I would demo first."
+          as="h2"
+          class="h-lg"
+        />
+      </div>
+
+      <div class="reel-progress-wrap" aria-hidden="true">
+        <div class="reel-progress-bar"></div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="reel-track" data-reel-track>
+        {FLAGSHIPS.map((item) => (
+          <a
+            href={item.path}
+            class="flagship-card"
+            style={`--card-accent:${item.accent}`}
+            data-cursor="Open Trace"
+            data-curtain-accent={item.accent}
+            data-curtain-label={item.name}
+          >
+            <div>
+              <div class="flagship-top">
+                <span class="flagship-index">{item.index} // {item.year}</span>
+                <span class="mono-label">{item.kicker}</span>
+              </div>
+              <h3 class="flagship-title">{item.name}</h3>
+              <p class="flagship-tagline">{item.tagline}</p>
+              <p class="flagship-summary">{item.summary}</p>
+
+              {item.image && (
+                <div class="flagship-image-preview">
+                  <img
+                    src={item.image}
+                    alt={item.imageAlt || `${item.name} interface preview`}
+                    width="1200"
+                    height="675"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              )}
+            </div>
+
+            <div>
+              <ul class="chip-row" role="list" style="margin-bottom:1.25rem;">
+                {item.stack.slice(0, 6).map((tech) => (
+                  <li class="chip">{tech}</li>
+                ))}
+              </ul>
+              <div class="flagship-foot">
+                <span>Inspect case study &amp; sandbox</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FILTERABLE WORK INDEX -->
+  <section id="work-index" class="section" aria-labelledby="work-index-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono-label">[03] Complete Shipped Archive</span>
+        <span class="mono-label" data-work-count>{WORKS.length} projects</span>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:1.25rem 2rem; margin-bottom:2rem;">
+        <SplitText id="work-index-heading" text="More tools and builds." as="h2" class="h-md" />
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          {kinds.map((kind) => (
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter-kind={kind}
+              aria-pressed={kind === 'All' ? 'true' : 'false'}
+            >
+              {kind}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <ul class="work-index" role="list" data-reveal>
+        {WORKS.map((work) => (
+          <li class="work-row" data-work-kind={work.kind}>
+            <span class="mono-label tabular">{work.index}</span>
+            <div>
+              <h3 class="work-name">{work.name}</h3>
+              <span class="mono-label">{work.kind} · {work.year}</span>
+            </div>
+            <div>
+              <p style="margin:0 0 0.55rem; color:var(--page-fg-2);">{work.blurb}</p>
+              <ul class="chip-row" role="list">
+                {work.stack.map((tech) => (
+                  <li class="chip">{tech}</li>
+                ))}
+              </ul>
+            </div>
+            <div class="work-links">
+              {work.live && (
+                <a href={work.live} target="_blank" rel="noopener noreferrer" class="inline-link">
+                  Live ↗
+                </a>
+              )}
+              {work.href && (
+                <a href={work.href} target="_blank" rel="noopener noreferrer" class="inline-link">
+                  Repo ↗
+                </a>
+              )}
+              {!work.href && !work.live && (
+                <span class="mono-label" style="padding:0.35rem 0.6rem; border:1px solid var(--page-line); font-size:0.7rem;">
+                  Workflow / Spec
+                </span>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. CAPABILITIES + CREDENTIALS -->
+  <section id="credentials" class="section" aria-labelledby="cap-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono-label">[04] Capabilities &amp; Credentials</span>
+        <span class="mono-label">Tools I defend in technical interviews</span>
+      </div>
+
+      <SplitText id="cap-heading" text="Stack, patents & papers." as="h2" class="h-lg" />
+
+      <div class="cap-grid" style="margin-top:clamp(2rem, 4vw, 3rem);" data-reveal>
+        {CAPABILITIES.map((cap) => (
+          <div class="cap-cell">
+            <div>
+              <h3 class="h-md" style="font-size:1.45rem;">{cap.title}</h3>
+              <p class="mono-label" style="margin-top:0.3rem;">{cap.note}</p>
+            </div>
+            <ul class="chip-row" role="list">
+              {cap.items.map((item) => (
+                <li class="chip">{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+
+      <div style="margin-top:clamp(3rem, 6vw, 4.5rem);">
+        <h3 class="mono-label" style="margin:0 0 1rem;">Patents, Publications, Honors &amp; Certifications</h3>
+        <ul class="ledger-list" role="list" data-reveal>
+          {CREDENTIALS.map((cred) => (
+            <li class="ledger-item">
+              <span class="mono-label" style="color:var(--page-accent);">{cred.kind}</span>
+              <div>
+                <div style="font-weight:600; color:var(--page-fg);">{cred.title}</div>
+                <div class="mono-label" style="margin-top:0.2rem;">
+                  {cred.issuer}{cred.id ? ` · ID ${cred.id}` : ''}
+                </div>
+              </div>
+              <div style="display:flex; gap:1rem; align-items:center;">
+                <span class="mono-label tabular">{cred.date}</span>
+                {cred.url && (
+                  <a href={cred.url} target="_blank" rel="noopener noreferrer" class="inline-link">
+                    Verify ↗
+                  </a>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PATH & TIMELINE -->
+  <section class="section" aria-labelledby="path-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono-label">[05] Trajectory</span>
+        <span class="mono-label">2024 — 2028</span>
+      </div>
+
+      <SplitText id="path-heading" text="Education & milestones." as="h2" class="h-md" />
+
+      <ul class="path-list" style="margin-top:2rem;" role="list" data-reveal>
+        {PATH.map((entry) => (
+          <li class="path-item">
+            <span class="mono-label tabular" style="color:var(--page-accent);">{entry.when}</span>
+            <div>
+              <h3 style="margin:0 0 0.35rem; font-family:var(--display); font-size:1.25rem;">{entry.what}</h3>
+              <p style="margin:0; color:var(--page-fg-2); max-width:64ch;">{entry.detail}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+
+      <div style="margin-top:clamp(3rem, 6vw, 4.5rem);" data-reveal>
+        <h2 class="mono-label" style="margin:0 0 1rem;">Quick Answers (FAQ)</h2>
+        <div class="faq-list">
+          {FAQ_ITEMS.map((faq) => (
+            <article class="faq-item">
+              <h3>{faq.q}</h3>
+              <p>{faq.a}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT CONSOLE -->
+  <section id="contact" class="section" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono-label">[06] Contact &amp; Hiring</span>
+        <span class="mono-label">{PROFILE.email}</span>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <SplitText
+            id="contact-heading"
+            text="Let us build something inspectable."
+            as="h2"
+            class="h-lg"
+          />
+          <p class="lede" style="margin-top:1.25rem;">
+            Open to web development, full-stack, and AI-integration internships as well as focused product engineering collaborations.
+          </p>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:2rem;">
+            <a href={`mailto:${PROFILE.email}`} class="btn btn-primary">
+              <span>Email {PROFILE.email}</span>
+            </a>
+            <button type="button" class="btn" data-copy-email={PROFILE.email}>
+              <span>Copy Email</span>
+            </button>
+            <a href={PROFILE.resume} download="Nithesh_BS_Resume.pdf" class="btn">
+              <span>Download Resume ↓</span>
+            </a>
+            {PROFILE.bookingUrl && (
+              <a href={PROFILE.bookingUrl} target="_blank" rel="noopener noreferrer" class="btn">
+                <span>Book a Call ↗</span>
+              </a>
+            )}
+          </div>
+
+          <ul class="chip-row" role="list" style="margin-top:2rem;">
+            <li>
+              <a href={PROFILE.github} target="_blank" rel="noopener noreferrer" class="inline-link">GitHub ↗</a>
+            </li>
+            <li>
+              <a href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer" class="inline-link">LinkedIn ↗</a>
+            </li>
+            <li>
+              <a href={PROFILE.leetcode} target="_blank" rel="noopener noreferrer" class="inline-link">LeetCode ↗</a>
+            </li>
+            <li>
+              <a href={PROFILE.hackerrank} target="_blank" rel="noopener noreferrer" class="inline-link">HackerRank ↗</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" data-contact-form action="/api/contact" method="POST" novalidate aria-labelledby="contact-form-title">
+          <h3 id="contact-form-title" class="h-md" style="font-size:1.35rem;">Send a direct note</h3>
+
+          <!-- Honeypot field hidden from users and assistive tech -->
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="contact-website">Website</label>
+            <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="field">
+            <label for="contact-name">Your Name <span aria-hidden="true">*</span></label>
+            <input
+              id="contact-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              enterkeyhint="next"
+              required
+              minlength="2"
+              maxlength="100"
+              aria-describedby="err-name"
+            />
+            <span id="err-name" class="field-error" data-error-for="name"></span>
+          </div>
+
+          <div class="field">
+            <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              enterkeyhint="next"
+              required
+              maxlength="160"
+              aria-describedby="err-email"
+            />
+            <span id="err-email" class="field-error" data-error-for="email"></span>
+          </div>
+
+          <div class="field">
+            <label for="contact-topic">Inquiry Type</label>
+            <select id="contact-topic" name="topic">
+              <option value="Internship Opportunity">Internship Opportunity</option>
+              <option value="Full-Stack / AI Collaboration">Full-Stack / AI Collaboration</option>
+              <option value="Book an Intro Call">Request Intro Call</option>
+              <option value="General">General</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+            <span id="msg-hint" class="field-hint">Share role details, timeline, or project scope (min 10 characters).</span>
+            <textarea
+              id="contact-message"
+              name="message"
+              required
+              minlength="10"
+              maxlength="3000"
+              aria-describedby="msg-hint err-message"
+            ></textarea>
+            <span id="err-message" class="field-error" data-error-for="message"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            <span>Send Message</span>
+          </button>
+
+          <p class="form-status" data-form-status aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</Base>

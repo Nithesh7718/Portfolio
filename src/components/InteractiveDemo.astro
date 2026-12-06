@@ -1,0 +1,169 @@
+---
+interface Props {
+  demoType: 'foundersignal' | 'ner-shield' | 'terminal-paradox' | 'webedx';
+  projectName: string;
+}
+
+const { demoType, projectName } = Astro.props;
+---
+
+<section class="section" aria-labelledby="demo-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="mono-label">[02] Interactive Trace Sandbox</span>
+      <span class="mono-label">Illustrative client-side simulation of {projectName}</span>
+    </div>
+
+    <div class="demo-box" data-demo-root={demoType}>
+      {demoType === 'foundersignal' && (
+        <div>
+          <div class="demo-head">
+            <div>
+              <h2 id="demo-heading" class="h-md">Evidence-to-Commitment Inspector</h2>
+              <p class="mono-label" style="margin-top:0.35rem;">
+                Inspect how spoken excerpts map to Fact / Inferred / Unknown + human approval
+              </p>
+            </div>
+            <div class="demo-pill-row" role="group" aria-label="Select sample transcript excerpt">
+              <button type="button" class="demo-tab" data-fs-sample="0" aria-pressed="true">Excerpt 01 · Delivery</button>
+              <button type="button" class="demo-tab" data-fs-sample="1" aria-pressed="false">Excerpt 02 · Budget</button>
+              <button type="button" class="demo-tab" data-fs-sample="2" aria-pressed="false">Excerpt 03 · Ambiguous</button>
+            </div>
+          </div>
+
+          <div style="display:grid; gap:1.25rem;">
+            <div style="padding:1rem; border:1px solid var(--page-line); background:var(--page-bg);">
+              <div class="mono-label" data-fs-meta>Speaker: Ops Lead · 00:14:22</div>
+              <p data-fs-quote style="margin:0.5rem 0 0; color:var(--page-fg); font-size:1.05rem;">
+                "We will ship the vendor CSV import fix by Friday 6 PM IST so Priya can run payroll reconciliation."
+              </p>
+            </div>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:1rem;">
+              <div style="padding:1rem; border:1px solid var(--page-line);">
+                <div class="mono-label">Extracted Commitment</div>
+                <p data-fs-commitment style="margin:0.4rem 0 0; font-weight:600;">Ship vendor CSV import fix before Friday 18:00 IST</p>
+              </div>
+              <div style="padding:1rem; border:1px solid var(--page-line);">
+                <div class="mono-label">Epistemic Classification</div>
+                <p data-fs-state style="margin:0.4rem 0 0; color:var(--page-accent); font-family:var(--mono);">FACT · Confidence 0.94 (Explicit owner + deadline)</p>
+              </div>
+              <div style="padding:1rem; border:1px solid var(--page-line);">
+                <div class="mono-label">Human-in-the-Loop Gate</div>
+                <p data-fs-approval-label aria-live="polite" style="margin:0.4rem 0 0.65rem; font-family:var(--mono);">Status: Pending Founder Review</p>
+                <button type="button" class="btn btn-compact" data-fs-approve aria-pressed="false">
+                  <span>Approve Commitment</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {demoType === 'ner-shield' && (
+        <div>
+          <div class="demo-head">
+            <div>
+              <h2 id="demo-heading" class="h-md">8-State Corridor Disruption Router</h2>
+              <p class="mono-label" style="margin-top:0.35rem;">
+                Toggle simulated corridor blocks to inspect emergency rerouting output
+              </p>
+            </div>
+            <div class="demo-pill-row" role="group" aria-label="Toggle disrupted corridors">
+              <button type="button" class="demo-tab" data-ner-corridor="NH-27" aria-pressed="false">NH-27 Assam–Meghalaya</button>
+              <button type="button" class="demo-tab" data-ner-corridor="NH-10" aria-pressed="false">NH-10 Sikkim Pass</button>
+              <button type="button" class="demo-tab" data-ner-corridor="NH-2" aria-pressed="false">NH-2 Nagaland–Manipur</button>
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1rem;">
+            <div style="padding:1rem; border:1px solid var(--page-line);">
+              <div class="mono-label">Active Corridor Status</div>
+              <p data-ner-status aria-live="polite" style="margin:0.45rem 0 0; font-weight:600; color:var(--page-accent);">All primary supply arteries clear (Low Risk)</p>
+            </div>
+            <div style="padding:1rem; border:1px solid var(--page-line);">
+              <div class="mono-label">Recommended Dispatch Path</div>
+              <p data-ner-route aria-live="polite" style="margin:0.45rem 0 0;">Guwahati Hub → Shillong → Silchar → Imphal / Aizawl trunk</p>
+            </div>
+            <div style="padding:1rem; border:1px solid var(--page-line);">
+              <div class="mono-label">States Monitored</div>
+              <p style="margin:0.45rem 0 0; font-family:var(--mono); font-size:0.86rem;">AS · ML · AR · NL · MN · MZ · TR · SK</p>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {demoType === 'terminal-paradox' && (
+        <div>
+          <div class="demo-head">
+            <div>
+              <h2 id="demo-heading" class="h-md">3-Rounds × 3-Doors Arena Simulator</h2>
+              <p class="mono-label" style="margin-top:0.35rem;">
+                Illustrative lock-step door selection + language switch for Round 2 Debug
+              </p>
+            </div>
+            <button type="button" class="btn btn-compact" data-tp-reset><span>Unlock / Switch Door</span></button>
+          </div>
+          <div style="display:grid; gap:1.25rem;">
+            <div>
+              <div class="mono-label" style="margin-bottom:0.5rem;">Step 1 · Pick one door in Round 1 (locks sibling doors)</div>
+              <div class="demo-pill-row" role="radiogroup" aria-label="Round 1 door selector">
+                <button type="button" class="demo-tab" data-tp-door="Door 01 · Array Paradox" aria-pressed="true">Door 01 · Array Paradox</button>
+                <button type="button" class="demo-tab" data-tp-door="Door 02 · Pointer Drift" aria-pressed="false">Door 02 · Pointer Drift</button>
+                <button type="button" class="demo-tab" data-tp-door="Door 03 · Graph Gate" aria-pressed="false">Door 03 · Graph Gate</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="mono-label" style="margin-bottom:0.5rem;">Step 2 · Round 2 Debug Language</div>
+              <div class="demo-pill-row" role="radiogroup" aria-label="Select debug language">
+                <button type="button" class="demo-tab" data-tp-lang="Python" aria-pressed="true">Python</button>
+                <button type="button" class="demo-tab" data-tp-lang="Java" aria-pressed="false">Java</button>
+                <button type="button" class="demo-tab" data-tp-lang="C" aria-pressed="false">C</button>
+                <button type="button" class="demo-tab" data-tp-lang="C++" aria-pressed="false">C++</button>
+                <button type="button" class="demo-tab" data-tp-lang="JavaScript" aria-pressed="false">JavaScript</button>
+              </div>
+            </div>
+
+            <div style="padding:1rem; border:1px solid var(--page-line); background:var(--page-bg);">
+              <div class="mono-label" data-tp-trace aria-live="polite">Locked: Door 01 · Array Paradox | Round 2 Runtime: Python</div>
+              <pre data-tp-snippet data-lenis-prevent style="margin:0.65rem 0 0; overflow-x:auto; font-family:var(--mono); font-size:0.86rem; color:var(--page-fg-2);">def first_missing_positive(nums):
+    # Bug: fails when negatives or gaps exist
+    return sorted(nums)[-1] + 1</pre>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {demoType === 'webedx' && (
+        <div>
+          <div class="demo-head">
+            <div>
+              <h2 id="demo-heading" class="h-md">HTML / CSS Challenge Validator</h2>
+              <p class="mono-label" style="margin-top:0.35rem;">
+                Edit the HTML below to see live sandboxed rendering + automated checks
+              </p>
+            </div>
+            <button type="button" class="btn btn-compact" data-webedx-reset><span>Reset Snippet</span></button>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.25rem;">
+            <div class="field">
+              <label for="webedx-editor">Challenge Markup</label>
+              <textarea id="webedx-editor" data-webedx-input data-lenis-prevent maxlength="10000" spellcheck="false" style="font-family:var(--mono); font-size:0.86rem; min-height:175px;">&lt;h1&gt;WebEDX Lab&lt;/h1&gt;
+&lt;p&gt;Build accessible semantic controls.&lt;/p&gt;
+&lt;button type="button"&gt;Run Validation&lt;/button&gt;</textarea>
+            </div>
+            <div style="display:grid; gap:0.85rem;">
+              <iframe
+                title="WebEDX sandboxed HTML preview"
+                data-webedx-frame
+                sandbox=""
+                style="width:100%; min-height:115px; border:1px solid var(--page-line); background:#11151d;"
+              ></iframe>
+              <ul class="chip-row" data-webedx-checks role="list" aria-live="polite"></ul>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  </div>
+</section>

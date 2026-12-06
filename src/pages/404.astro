@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { PROFILE } from '../content';
+---
+
+<Base
+  title={`404 — Signal Lost | ${PROFILE.name}`}
+  description="The requested trace could not be found on Nithesh B S's portfolio."
+  canonicalPath="/404"
+>
+  <section class="hero" aria-labelledby="not-found-title">
+    <div class="wrap" style="padding-block:4rem;">
+      <p class="mono-label" style="color:var(--page-accent); margin-bottom:1rem;">ERROR 404 // SIGNAL DROPPED</p>
+      <h1 id="not-found-title" class="h-xl" style="font-size:clamp(2.8rem, 10vw, 8.5rem);">
+        Signal lost <em class="serif-accent">in transit.</em>
+      </h1>
+      <p class="lede" style="margin-top:1.5rem;">
+        That route does not exist on this trace. Head back to the main index or jump directly to a flagship case study.
+      </p>
+      <div class="hero-actions" style="margin-top:2rem;">
+        <a href="/" class="btn btn-primary"><span>Return Home</span></a>
+        <a href="/work/foundersignal" class="btn"><span>Open FounderSignal</span></a>
+        <a href="/#contact" class="btn"><span>Contact {PROFILE.shortMark}</span></a>
+      </div>
+    </div>
+  </section>
+</Base>

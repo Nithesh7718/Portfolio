@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Optional AI crawler controls — uncomment any lines below if you prefer to opt out:
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+
+Sitemap: https://nithesh-portfolio.vercel.app/sitemap-index.xml

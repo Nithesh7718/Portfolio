@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" style="background:#0b0812;font-family:system-ui,-apple-system,sans-serif;">
+  <!-- Window Header -->
+  <rect x="0" y="0" width="1200" height="44" fill="#120c1d" stroke="#261938" stroke-width="1"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="96" y="27" fill="#9d8bb4" font-size="13" font-family="monospace" letter-spacing="1">THE TERMINAL PARADOX // 3 ROUNDS × 3 DOORS CODING ARENA</text>
+  <rect x="995" y="11" width="180" height="22" rx="11" fill="#2b1216" stroke="#ff5e3a" stroke-width="1"/>
+  <circle cx="1010" cy="22" r="4" fill="#ff5e3a"/>
+  <text x="1023" y="26" fill="#ff5e3a" font-size="11" font-family="monospace" font-weight="bold">60 LIVE PARTICIPANTS</text>
+
+  <!-- Left: 3 Rounds progression -->
+  <rect x="30" y="70" width="380" height="575" rx="4" fill="#110c1c" stroke="#251938"/>
+  <text x="55" y="105" fill="#ff5e3a" font-size="12" font-family="monospace" font-weight="bold">01 // LOCK-STEP ROUND DOORS</text>
+
+  <!-- Round 1 -->
+  <rect x="55" y="130" width="330" height="125" rx="4" fill="#191226" stroke="#ff5e3a" stroke-width="1.5"/>
+  <text x="75" y="158" fill="#ff5e3a" font-size="12" font-family="monospace">ROUND 1 · MCQ QUIZ (15m)</text>
+  <text x="75" y="184" fill="#ffffff" font-size="14" font-weight="bold">Door 01: Algorithm Paradox [CHOSEN]</text>
+  <text x="75" y="206" fill="#9a8ba8" font-size="12">Door 02 &amp; 03 permanently locked</text>
+  <text x="75" y="232" fill="#27c93f" font-size="11" font-family="monospace">PASSED &gt;= 50% THRESHOLD (14/15)</text>
+
+  <!-- Round 2 -->
+  <rect x="55" y="270" width="330" height="135" rx="4" fill="#191226" stroke="#ff5e3a" stroke-width="1.5"/>
+  <text x="75" y="298" fill="#ff5e3a" font-size="12" font-family="monospace">ROUND 2 · MULTI-LANG DEBUG (15m)</text>
+  <text x="75" y="324" fill="#ffffff" font-size="14" font-weight="bold">Door 02: Pointer Drift [ACTIVE]</text>
+  <text x="75" y="346" fill="#9a8ba8" font-size="12">Langs: Python · Java · C · C++ · JS</text>
+  <text x="75" y="376" fill="#ffbd2e" font-size="11" font-family="monospace">JUDGE0 SANDBOX EXECUTION IN PROGRESS</text>
+
+  <!-- Round 3 -->
+  <rect x="55" y="420" width="330" height="115" rx="4" fill="#0d0915" stroke="#1c1328"/>
+  <text x="75" y="448" fill="#6f5e82" font-size="12" font-family="monospace">ROUND 3 · CODING CONQUEST (25m)</text>
+  <text x="75" y="474" fill="#6f5e82" font-size="14" font-weight="bold">Door 01 / 02 / 03 Locked</text>
+  <text x="75" y="500" fill="#6f5e82" font-size="12">Unlocks upon completing Round 2</text>
+
+  <rect x="55" y="550" width="330" height="75" rx="4" fill="#0d0915" stroke="#1f142e"/>
+  <text x="75" y="580" fill="#ff5e3a" font-size="12" font-family="monospace">LIVE FIRESTORE STATE SYNC</text>
+  <text x="75" y="602" fill="#9a8ba8" font-size="12">Event: IT Dept Kalam Xenria (13 Mar 2026)</text>
+
+  <!-- Center & Right: Code Editor & Judge0 Execution Output -->
+  <rect x="435" y="70" width="735" height="575" rx="4" fill="#110c1c" stroke="#251938"/>
+  <text x="465" y="105" fill="#ff5e3a" font-size="12" font-family="monospace" font-weight="bold">02 // REAL-TIME DEBUG SANDBOX &amp; HIDDEN TEST VALIDATION</text>
+
+  <rect x="465" y="130" width="675" height="280" rx="4" fill="#090610" stroke="#251739"/>
+  <text x="485" y="160" fill="#ff5e3a" font-size="12" font-family="monospace">// Language: Python 3.11 · Judge0 Sandbox Execution</text>
+  <text x="485" y="190" fill="#d2a8ff" font-size="14" font-family="monospace">def first_missing_positive(nums: list[int]) -&gt; int:</text>
+  <text x="515" y="215" fill="#79c0ff" font-size="14" font-family="monospace">n = len(nums)</text>
+  <text x="515" y="240" fill="#79c0ff" font-size="14" font-family="monospace">for i in range(n):</text>
+  <text x="545" y="265" fill="#ffa657" font-size="14" font-family="monospace">while 1 &lt;= nums[i] &lt;= n and nums[nums[i]-1] != nums[i]:</text>
+  <text x="575" y="290" fill="#79c0ff" font-size="14" font-family="monospace">nums[nums[i]-1], nums[i] = nums[i], nums[nums[i]-1]</text>
+  <text x="515" y="315" fill="#79c0ff" font-size="14" font-family="monospace">return next((i + 1 for i in range(n) if nums[i] != i + 1), n + 1)</text>
+
+  <rect x="485" y="345" width="160" height="35" rx="3" fill="#ff5e3a"/>
+  <text x="505" y="368" fill="#ffffff" font-size="12" font-family="monospace" font-weight="bold">SUBMIT TO JUDGE0</text>
+  <text x="665" y="368" fill="#27c93f" font-size="12" font-family="monospace">✓ Server-side hidden test validation</text>
+
+  <!-- Leaderboard & Admin Monitor -->
+  <rect x="465" y="430" width="675" height="195" rx="4" fill="#0d0915" stroke="#201530"/>
+  <text x="485" y="460" fill="#ff5e3a" font-size="12" font-family="monospace">ADMIN MONITOR &amp; ARENA PROGRESSION</text>
+  <text x="485" y="495" fill="#ffffff" font-size="14">Round 01 · Timed Quiz Challenge (50% threshold unlocks Round 2)</text>
+  <text x="485" y="525" fill="#ffffff" font-size="14">Round 02 · Multi-Language Debug Arena (Python, Java, C, C++, JS)</text>
+  <text x="485" y="555" fill="#ffffff" font-size="14">Round 03 · Coding Conquest · 60 live participants on 13 Mar 2026</text>
+  <text x="485" y="595" fill="#9a8ba8" font-size="11" font-family="monospace">Architecture: Next.js · Cloud Firestore · Judge0 API · Zero client answer leaks</text>
+</svg>
