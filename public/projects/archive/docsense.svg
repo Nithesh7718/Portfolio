@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect width="480" height="300" rx="16" fill="#111216"/>
+  <rect x="24" y="24" width="432" height="44" rx="10" fill="#1b1d24" stroke="#FF4D1C" stroke-opacity="0.4"/>
+  <text x="42" y="51" fill="#EEEAE2" font-family="monospace" font-size="14">07 // DOCSENSE RAG INTELLIGENCE</text>
+  <rect x="24" y="88" width="432" height="90" rx="12" fill="#1b1d24" stroke="#ffffff22"/>
+  <text x="42" y="120" fill="#FF4D1C" font-family="monospace" font-size="12">FASTAPI + VECTOR SEARCH</text>
+  <text x="42" y="148" fill="#EEEAE2" font-family="monospace" font-size="13">Source-backed passage retrieval &amp; semantic Q&amp;A</text>
+  <rect x="24" y="196" width="432" height="80" rx="12" fill="#1b1d24" stroke="#FF4D1C"/>
+  <text x="42" y="228" fill="#EEEAE2" font-family="monospace" font-size="13">Indian Patent Application Filed</text>
+  <text x="42" y="254" fill="#FF4D1C" font-family="monospace" font-size="12">Ref: 202641129116/IPINDIA · 29 Oct 2026</text>
+</svg>

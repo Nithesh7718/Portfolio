@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect width="480" height="300" rx="16" fill="#111216"/>
+  <rect x="24" y="24" width="432" height="44" rx="10" fill="#1b1d24" stroke="#FF4D1C" stroke-opacity="0.4"/>
+  <text x="42" y="51" fill="#EEEAE2" font-family="monospace" font-size="14">06 // EDITH-J MULTIMODAL ASSISTANT</text>
+  <rect x="24" y="88" width="204" height="188" rx="12" fill="#1b1d24" stroke="#ffffff22"/>
+  <text x="42" y="120" fill="#FF4D1C" font-family="monospace" font-size="12">VOSK VOICE PIPELINE</text>
+  <text x="42" y="148" fill="#EEEAE2" font-family="monospace" font-size="13">Java 25 + Javalin</text>
+  <text x="42" y="178" fill="#9ca1ae" font-family="monospace" font-size="12">Intent Router -> REST</text>
+  <text x="42" y="208" fill="#9ca1ae" font-family="monospace" font-size="12">SQLite Notes &amp; Alerts</text>
+  <rect x="252" y="88" width="204" height="188" rx="12" fill="#1b1d24" stroke="#FF4D1C"/>
+  <text x="270" y="120" fill="#EEEAE2" font-family="monospace" font-size="12">RESEARCH &amp; IP</text>
+  <text x="270" y="152" fill="#FF4D1C" font-family="monospace" font-size="13">IJEDR Vol. 14 Iss. 2</text>
+  <text x="270" y="182" fill="#EEEAE2" font-family="monospace" font-size="12">Patent App Filed:</text>
+  <text x="270" y="206" fill="#9ca1ae" font-family="monospace" font-size="12">202541120436/IPINDIA</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect width="480" height="300" rx="16" fill="#111216"/>
+  <rect x="24" y="24" width="432" height="44" rx="10" fill="#1b1d24" stroke="#FF4D1C" stroke-opacity="0.4"/>
+  <text x="42" y="51" fill="#EEEAE2" font-family="monospace" font-size="14">08 // FRONTEND DEVELOPMENT LAB (14 BUILDS)</text>
+  <rect x="24" y="88" width="132" height="84" rx="10" fill="#1b1d24" stroke="#ffffff22"/>
+  <rect x="174" y="88" width="132" height="84" rx="10" fill="#1b1d24" stroke="#ffffff22"/>
+  <rect x="324" y="88" width="132" height="84" rx="10" fill="#1b1d24" stroke="#FF4D1C"/>
+  <text x="42" y="135" fill="#EEEAE2" font-family="monospace" font-size="12">CSS Grid</text>
+  <text x="192" y="135" fill="#EEEAE2" font-family="monospace" font-size="12">Flexbox</text>
+  <text x="342" y="135" fill="#FF4D1C" font-family="monospace" font-size="12">WCAG a11y</text>
+  <rect x="24" y="190" width="432" height="86" rx="10" fill="#1b1d24" stroke="#ffffff18"/>
+  <text x="42" y="224" fill="#EEEAE2" font-family="monospace" font-size="13">freeCodeCamp Responsive Web Design Workbench</text>
+  <text x="42" y="250" fill="#9ca1ae" font-family="monospace" font-size="12">nithesh7718.github.io/freeCodeCamp/</text>
+</svg>
