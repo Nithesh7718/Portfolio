@@ -16,7 +16,7 @@ export function FlagshipSceneVisual({ project }: { project: FlagshipProject }) {
             <span className="h-2 w-2 rounded-full bg-[#FF4D1C]" />
             EVIDENCE GRAPH // COMMITMENT TRACE
           </span>
-          <span>GNANI PRISMA STT</span>
+          <span>ILLUSTRATIVE UI PREVIEW</span>
         </div>
 
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -108,7 +108,7 @@ export function FlagshipSceneVisual({ project }: { project: FlagshipProject }) {
             <span className="h-2 w-2 rounded-full bg-[#38f2b8]" />
             8-STATE CORRIDOR MAP // POSTGIS + LEAFLET
           </span>
-          <span className="text-[#38f2b8]">SIH 2026 TOP PERFORMER</span>
+          <span className="text-[#38f2b8]">ILLUSTRATIVE UI PREVIEW</span>
         </div>
 
         <div className="relative mt-4 overflow-hidden rounded-xl border border-[#38f2b8]/25 bg-[#060a0a] p-3">
@@ -195,7 +195,7 @@ export function FlagshipSceneVisual({ project }: { project: FlagshipProject }) {
             <span className="h-2 w-2 rounded-full bg-[#FF4D1C]" />
             ARENA TELEMETRY // 60 LIVE PLAYERS
           </span>
-          <span>13 MAR 2026</span>
+          <span>ILLUSTRATIVE UI PREVIEW</span>
         </div>
 
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
@@ -254,7 +254,7 @@ status: 200 OK · active_participants: 60`}
           <span className="h-2 w-2 rounded-full bg-[#59b2ff]" />
           WEBEDX // SPLIT-PANE CHALLENGE RUNNER
         </span>
-        <span className="text-[#8ac9ff]">PATENT APP 202641060627</span>
+        <span className="text-[#8ac9ff]">ILLUSTRATIVE UI PREVIEW</span>
       </div>
 
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
