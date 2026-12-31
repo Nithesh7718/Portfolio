@@ -300,7 +300,7 @@ export function HeroSection() {
                   <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
                   SIET &apos;28
                 </span>
-                <span>CGPA 8.18</span>
+                <span>CGPA 8.25</span>
               </div>
             </div>
 
