@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono, Plus_Jakarta_Sans, Syne } from "next/font/google";
 import type { ReactNode } from "react";
-import { CustomCursor } from "@/components/chrome/CustomCursor";
-import { Preloader } from "@/components/chrome/Preloader";
 import { SmoothScrollProvider } from "@/components/chrome/SmoothScrollProvider";
 import { ThemeProvider } from "@/components/chrome/ThemeProvider";
 import { MotionProvider } from "@/components/motion/MotionProvider";
@@ -153,13 +151,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
 
-        <div className="signal-noise" aria-hidden="true" />
 
         <ThemeProvider>
           <MotionProvider>
             <SmoothScrollProvider>
-              <Preloader />
-              <CustomCursor />
               {children}
             </SmoothScrollProvider>
           </MotionProvider>
