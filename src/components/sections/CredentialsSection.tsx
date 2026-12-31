@@ -26,7 +26,7 @@ export function CredentialsSection() {
           className="text-section text-[var(--ink)]"
         />
         <p className="mt-4 text-sm leading-relaxed text-[var(--muted)]">
-          Every intellectual property milestone listed below is an active Indian patent application filed with IPINDIA alongside published papers and verified national rankings.
+          Selected patent-application references, publications and competition or academic recognitions. Patent listings describe the application record and do not imply that I personally developed every associated project.
         </p>
       </div>
 
@@ -99,7 +99,7 @@ export function CredentialsSection() {
                   Verified Certifications
                 </h3>
                 <p className="font-mono text-xs text-[var(--muted)]">
-                  6 credentials · Hugging Face, Google, HackerRank, MongoDB
+                  {CERTIFICATIONS.length} credentials · AI, cloud, programming and web development
                 </p>
               </div>
               <button
