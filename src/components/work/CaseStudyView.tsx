@@ -1,7 +1,7 @@
 "use client";
 
 import { m } from "framer-motion";
-import { ArrowLeft, ArrowRight, ExternalLink, Layers3 } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { FlagshipSceneVisual } from "@/components/sections/FlagshipVisuals";
@@ -110,17 +110,6 @@ function AnimatedArchitectureDiagram({
         </svg>
       </div>
 
-      {/* Explicit placeholder note for custom architecture diagram */}
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-dashed border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 font-mono text-xs text-[var(--muted)]">
-        <span className="flex items-center gap-2">
-          <Layers3 className="h-4 w-4 text-[var(--accent-text)]" aria-hidden="true" />
-          <span>
-            Diagram placeholder: swap with final SVG/PNG at{" "}
-            <code className="text-[var(--ink)]">/public/projects/{project.slug}/architecture.svg</code>
-          </span>
-        </span>
-        <span className="text-[var(--accent-text)]">4-NODE TRACE</span>
-      </div>
     </div>
   );
 }
@@ -272,6 +261,18 @@ export function CaseStudyView({
         </p>
 
         <AnimatedArchitectureDiagram project={project} />
+      </section>
+
+      <section className="mt-12 rounded-3xl border border-[var(--accent)]/35 bg-[var(--accent-dim)] p-6 sm:p-9">
+        <p className="font-mono text-xs font-semibold tracking-wider text-[var(--accent-text)] uppercase">
+          Project outcome
+        </p>
+        <h2 className="mt-2 font-display text-2xl font-bold text-[var(--ink)] sm:text-3xl">
+          What this build delivered
+        </h2>
+        <p className="mt-3 max-w-4xl text-sm leading-relaxed text-[var(--ink)] sm:text-base">
+          {project.outcome}
+        </p>
       </section>
 
       {/* Stack chips & Key Engineering Decisions */}
