@@ -845,7 +845,7 @@ export const QUICK_ANSWERS: QuickAnswerItem[] = [
   {
     question: "Who is Nithesh?",
     answer:
-      "Nithesh B S is a B.Tech Information Technology undergraduate (Class of 2028) at Sri Shakthi Institute of Engineering and Technology in Coimbatore, based in Pollachi, Tamil Nadu. He earned an Elite + Gold certificate (93%) in IIT Kharagpur's NPTEL Cloud Computing course and is listed as a co-author on patent applications and journal publications.",
+      "Nithesh B S is a B.Tech Information Technology undergraduate (Class of 2028) at Sri Shakthi Institute of Engineering and Technology in Coimbatore, based in Pollachi, Tamil Nadu. He earned an Elite + Gold certificate (93%) in IIT Kharagpur's NPTEL Cloud Computing course. His profile also lists patent applications and journal publications.",
   },
   {
     question: "What has he built?",
