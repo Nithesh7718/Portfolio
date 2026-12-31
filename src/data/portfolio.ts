@@ -153,8 +153,6 @@ export const PROFILE = {
     institution: "Sri Shakthi Institute of Engineering and Technology",
     location: "Coimbatore, Tamil Nadu",
     span: "2024 — 2028",
-    cgpa: "8.25",
-    semesters: "Current CGPA listed in my LinkedIn education profile",
   },
 } as const;
 
@@ -212,14 +210,6 @@ export const METRICS: MetricItem[] = [
     label: "Live arena participants",
     context: "The Terminal Paradox · 13 Mar 2026",
   },
-  {
-    id: "cgpa",
-    target: 8.25,
-    decimals: 2,
-    displayFallback: "8.25",
-    label: "B.Tech IT CGPA",
-    context: "As listed in current LinkedIn education profile",
-  },
 ];
 
 export const PILLARS: PillarItem[] = [
@@ -274,11 +264,8 @@ export const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     built:
       "Conversations become source-linked commitments, locked only after a human approves them.",
     stats: [
-      // TODO: verify stat with Nithesh before launch
       { value: "3", label: "Pipeline stages", detail: "transcribe, extract, evidence graph" },
-      // TODO: verify stat with Nithesh before launch
       { value: "1", label: "Mandatory approval gate", detail: "explicit founder sign-off" },
-      // TODO: verify stat with Nithesh before launch
       { value: "0", label: "Unreviewed actions", detail: "nothing auto-commits" },
     ],
     summary:
@@ -361,11 +348,8 @@ export const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     before: "Supply chains in Northeast India break with no clear alternate route.",
     built: "A live GIS view of disruptions, fleets and rerouted corridors.",
     stats: [
-      // TODO: verify stat with Nithesh before launch
       { value: "8", label: "States covered", detail: "Northeast India corridors" },
-      // TODO: verify stat with Nithesh before launch
       { value: "16h", label: "Hackathon build", detail: "internal SIH sprint" },
-      // TODO: verify stat with Nithesh before launch
       { value: "Top", label: "Performer", detail: "internal SIH 2026 at SIET" },
     ],
     summary:
@@ -437,11 +421,8 @@ export const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     built:
       "A three-round arena with real-time sync and no answers on the client.",
     stats: [
-      // TODO: verify stat with Nithesh before launch
       { value: "60", label: "Live participants", detail: "13 March 2026 event" },
-      // TODO: verify stat with Nithesh before launch
       { value: "3", label: "Locked rounds", detail: "Quiz, Debug, Conquest" },
-      // TODO: verify stat with Nithesh before launch
       { value: "0", label: "Client answer leaks", detail: "server-only evaluation" },
     ],
     summary:
@@ -519,11 +500,8 @@ export const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     before: "Learning web dev means juggling tutorials and no real feedback.",
     built: "A coding LMS with live preview and automated test validation.",
     stats: [
-      // TODO: verify stat with Nithesh before launch
       { value: "1", label: "Publication", detail: "IJPREMS Vol. 5 Issue 11" },
-      // TODO: verify stat with Nithesh before launch
       { value: "1", label: "Patent application", detail: "IPINDIA 202641060627" },
-      // TODO: verify stat with Nithesh before launch
       { value: "2", label: "RBAC roles", detail: "student / admin" },
     ],
     summary:
@@ -776,11 +754,11 @@ export const CREDENTIALS_TIMELINE: CredentialEntry[] = [
   },
   {
     kind: "Honor",
-    title: "NPTEL Cloud Computing — Elite + Gold (93%, Top 2% of 46,098)",
+    title: "NPTEL Cloud Computing — Elite + Gold (93%)",
     issuer: "IIT Kharagpur / NPTEL",
     date: "Nov 2026",
     reference: "NOC-4WR8-8KYC-9G3KD",
-    detail: "Ranked in top 2% nationwide among 46,098 certified candidates.",
+    detail: "Earned the Elite + Gold certification with a score of 93%.",
   },
   {
     kind: "Honor",
@@ -867,7 +845,7 @@ export const QUICK_ANSWERS: QuickAnswerItem[] = [
   {
     question: "Who is Nithesh?",
     answer:
-      "Nithesh B S is a B.Tech Information Technology undergraduate (Class of 2028, 8.18 CGPA) at Sri Shakthi Institute of Engineering and Technology in Coimbatore, based in Pollachi, Tamil Nadu. He ranked in the Top 2% nationwide (93% Elite + Gold) in IIT Kharagpur's NPTEL Cloud Computing course and is co-author on two journal publications and three filed Indian patent applications.",
+      "Nithesh B S is a B.Tech Information Technology undergraduate (Class of 2028) at Sri Shakthi Institute of Engineering and Technology in Coimbatore, based in Pollachi, Tamil Nadu. He earned an Elite + Gold certificate (93%) in IIT Kharagpur's NPTEL Cloud Computing course and is listed as a co-author on patent applications and journal publications.",
   },
   {
     question: "What has he built?",
