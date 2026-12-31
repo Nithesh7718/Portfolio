@@ -1,5 +1,4 @@
 import { Navbar } from "@/components/chrome/Navbar";
-import { SignalSpine } from "@/components/chrome/SignalSpine";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { CredentialsSection } from "@/components/sections/CredentialsSection";
 import { FaqSection } from "@/components/sections/FaqSection";
@@ -15,7 +14,6 @@ export default function HomePage() {
   return (
     <>
       <Navbar />
-      <SignalSpine />
       <main id="main-content" tabIndex={-1} className="outline-none">
         <HeroSection />
         <MetricsSection />
