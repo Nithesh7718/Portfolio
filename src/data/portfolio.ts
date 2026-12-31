@@ -196,7 +196,7 @@ export const METRICS: MetricItem[] = [
     suffix: "%",
     displayFallback: "Top 2%",
     label: "NPTEL Cloud Computing",
-    context: "93% Elite + Gold · IIT Kharagpur (of 46,098)",
+    context: "Elite + Gold · IIT Kharagpur",
   },
   {
     id: "patents",
@@ -624,6 +624,19 @@ export const MORE_BUILDS: ArchiveBuild[] = [
   },
   {
     index: "06",
+    name: "HackerRank Orchestrate — Campaign Budget Agent",
+    category: "AI & Automation",
+    year: "2026",
+    blurb:
+      "Python decision agent that allocates campaign budgets using evidence retrieval, typed validation, deterministic checks and a separate evaluation pipeline.",
+    proof: "HackerRank Orchestrate · Rank #273 / 4,459 participants",
+    stack: ["Python", "LLM Agents", "Evidence Retrieval", "Validation", "Evaluation"],
+    previewImage: "/projects/archive/campaign-budget-agent.svg",
+    previewAlt: "Campaign Budget Agent decision pipeline and evidence validation preview",
+    repo: "https://github.com/Nithesh7718/campaign-budget-agent",
+  },
+  {
+    index: "06",
     name: "Telegram AI Day Planner (EDITH Calendar Automation)",
     category: "AI & Automation",
     year: "2026",
@@ -737,8 +750,8 @@ export const STACK_GROUPS: StackGroup[] = [
 export const CREDENTIALS_HEADLINES: CredentialHeadline[] = [
   {
     value: "3",
-    label: "Patent applications co-authored",
-    detail: "DocSense, EDITH & WebEDX · roles vary by application",
+    label: "Patent applications listed",
+    detail: "DocSense (co-author) · EDITH & WebEDX (see filing records)",
   },
   {
     value: "2",
@@ -748,18 +761,18 @@ export const CREDENTIALS_HEADLINES: CredentialHeadline[] = [
   {
     value: "Top 2%",
     label: "NPTEL Cloud Computing",
-    detail: "93% Elite + Gold · IIT Kharagpur (of 46,098)",
+    detail: "Elite + Gold · IIT Kharagpur",
   },
 ];
 
 export const CREDENTIALS_TIMELINE: CredentialEntry[] = [
   {
     kind: "Patent Application",
-    title: "DocSense — AI-Powered Document Intelligence Using RAG",
+    title: "DocSense — AI-Powered Document Intelligence Using RAG (Patent Application)",
     issuer: "Indian Patent Office (IPINDIA) · Application Filed",
     date: "29 Oct 2026",
     reference: "202641129116/IPINDIA",
-    detail: "Patent application filed for source-backed vector passage retrieval architecture.",
+    detail: "Listed as a co-author on the patent application. I did not develop or contribute to the DocSense project itself.",
   },
   {
     kind: "Honor",
