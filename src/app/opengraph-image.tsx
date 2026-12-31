@@ -34,7 +34,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>NBS // SIGNAL TRACE</span>
-          <span style={{ color: "#c23109" }}>B.TECH IT &apos;28 · CGPA 8.18</span>
+          <span style={{ color: "#c23109" }}>B.TECH IT &apos;28 · CGPA 8.25</span>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
