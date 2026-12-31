@@ -81,12 +81,9 @@ export function CredentialsSection() {
             <p className="mt-1 text-sm text-[var(--muted)]">
               {PROFILE.education.institution} · {PROFILE.education.location}
             </p>
-            <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-[var(--border)] pt-4 font-mono text-xs">
-              <span className="rounded-full bg-[var(--accent-dim)] px-3 py-1 font-semibold text-[var(--accent-text)]">
-                CGPA {PROFILE.education.cgpa}
-              </span>
-              <span className="text-[var(--muted)]">
-                {PROFILE.education.semesters}
+            <div className="mt-4 border-t border-[var(--border)] pt-4">
+              <span className="inline-flex rounded-full bg-[var(--accent-dim)] px-3 py-1 font-mono text-xs font-semibold text-[var(--accent-text)]">
+                Undergraduate · 2024–2028
               </span>
             </div>
           </div>
