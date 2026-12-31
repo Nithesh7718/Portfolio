@@ -202,8 +202,8 @@ export const METRICS: MetricItem[] = [
     id: "patents",
     target: 3,
     displayFallback: "3",
-    label: "Patent applications filed",
-    context: "DocSense, EDITH, WebEDX (IPINDIA)",
+    label: "Patent applications listed",
+    context: "DocSense co-author · EDITH and WebEDX filing records",
   },
   {
     id: "participants",
