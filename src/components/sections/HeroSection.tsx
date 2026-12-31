@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDownRight, ArrowUpRight, FileText, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, FileText, Mail } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 
 export function HeroSection() {
@@ -49,7 +49,7 @@ export function HeroSection() {
             <span className="font-mono text-[11px] tracking-wider text-[var(--muted)]">FIND ME</span>
             {PROFILE.socials.filter((item) => item.label === "GitHub" || item.label === "LinkedIn").map((item) => (
               <a key={item.label} href={item.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--ink)] hover:text-[var(--accent-text)]">
-                {item.label === "GitHub" ? <Github className="h-4 w-4" /> : <Linkedin className="h-4 w-4" />}
+                <span aria-hidden="true" className="font-mono text-xs">{item.label === "GitHub" ? "GH" : "in"}</span>
                 {item.label}<ArrowUpRight className="h-3 w-3" />
               </a>
             ))}
