@@ -614,7 +614,7 @@ export const MORE_BUILDS: ArchiveBuild[] = [
     repo: "https://github.com/Nithesh7718/campaign-budget-agent",
   },
   {
-    index: "06",
+    index: "07",
     name: "Telegram AI Day Planner (EDITH Calendar Automation)",
     category: "AI & Automation",
     year: "2026",
@@ -626,7 +626,7 @@ export const MORE_BUILDS: ArchiveBuild[] = [
     previewAlt: "Telegram AI Day Planner deduplication and Google Calendar workflow preview",
   },
   {
-    index: "07",
+    index: "08",
     name: "EDITH Multimodal Voice Assistant (EDITH-J)",
     category: "AI & Automation",
     year: "2026",
@@ -639,7 +639,7 @@ export const MORE_BUILDS: ArchiveBuild[] = [
     repo: "https://github.com/EE-IT-B-batch1/EDITH-J",
   },
   {
-    index: "08",
+    index: "09",
     name: "Frontend Development Lab (freeCodeCamp)",
     category: "Full-Stack",
     year: "2024",
@@ -653,7 +653,7 @@ export const MORE_BUILDS: ArchiveBuild[] = [
     repo: "https://github.com/Nithesh7718/freeCodeCamp",
   },
   {
-    index: "09",
+    index: "10",
     name: "AyurNutriCare Prototype",
     category: "Full-Stack",
     year: "2025",
@@ -667,7 +667,7 @@ export const MORE_BUILDS: ArchiveBuild[] = [
     repo: "https://github.com/Team-Qua-n-tum/AyurNutriCare",
   },
   {
-    index: "10",
+    index: "11",
     name: "Virtual Industry Simulations",
     category: "Systems & Security",
     year: "2026",
