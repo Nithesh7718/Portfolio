@@ -119,15 +119,14 @@ export type QuickAnswerItem = {
 export const PROFILE = {
   name: "Nithesh B S",
   mark: "NBS",
-  role: "Full-Stack & AI Systems Builder",
-  subline: "Full-stack & AI systems builder. B.Tech IT, 2028.",
+  role: "B.Tech IT Student · Software & AI Engineering",
+  subline: "I build practical software and AI-powered systems. B.Tech IT, 2028.",
   statusChip: "Open to internships (remote / on-site)",
   eyebrow:
-    "Seeking web, full-stack & AI-integration internships (remote / on-site)",
+    "Interested in software engineering, applied AI & forward deployed engineering internships",
   infoStrip: [
     "B.Tech IT '28",
     "SIET Coimbatore",
-    "CGPA 8.18",
     "Pollachi, Tamil Nadu, India",
   ],
   portrait: "/portrait-cutout.webp",
@@ -146,16 +145,16 @@ export const PROFILE = {
     },
   ],
   aboutStatement:
-    "I learn by shipping real tools and checking every assumption against source data.",
+    "I like taking a real problem, understanding the workflow behind it, and building software that makes the work simpler and more reliable.",
   skillsLead:
-    "I start from the data model and the failure cases, then build the interface people actually touch.",
+    "A practical toolkit for building useful interfaces, dependable backends, and AI-assisted workflows.",
   education: {
     degree: "B.Tech Information Technology",
     institution: "Sri Shakthi Institute of Engineering and Technology",
     location: "Coimbatore, Tamil Nadu",
     span: "2024 — 2028",
-    cgpa: "8.18",
-    semesters: "Sem 1–4: 8.44 · 8.32 · 8.05 · 8.18",
+    cgpa: "8.25",
+    semesters: "Current CGPA listed in my LinkedIn education profile",
   },
 } as const;
 
@@ -163,8 +162,8 @@ export const HERO_WHOAMI = {
   built: "FounderSignal, evidence graph + approval gate",
   shipped: "60-player live coding arena",
   filed: "3 patent applications",
-  studying: "B.Tech IT, 2028, CGPA 8.18",
-  looking_for: "web, full-stack & AI-integration internships",
+  studying: "B.Tech Information Technology, 2024–2028",
+  looking_for: "software engineering, AI engineering & FDE internships",
 } as const;
 
 export const HERO_FLOATING_TAGS = [
@@ -197,7 +196,7 @@ export const METRICS: MetricItem[] = [
     suffix: "%",
     displayFallback: "Top 2%",
     label: "NPTEL Cloud Computing",
-    context: "93% Elite + Gold · IIT Kharagpur (of 46,098)",
+    context: "Elite + Gold · IIT Kharagpur",
   },
   {
     id: "patents",
@@ -215,11 +214,11 @@ export const METRICS: MetricItem[] = [
   },
   {
     id: "cgpa",
-    target: 8.18,
+    target: 8.25,
     decimals: 2,
-    displayFallback: "8.18",
+    displayFallback: "8.25",
     label: "B.Tech IT CGPA",
-    context: "Sem 1–4: 8.44, 8.32, 8.05, 8.18",
+    context: "As listed in current LinkedIn education profile",
   },
 ];
 
@@ -612,6 +611,32 @@ export const ARCHIVE_CATEGORIES: ArchiveCategory[] = [
 export const MORE_BUILDS: ArchiveBuild[] = [
   {
     index: "05",
+    name: "Dellivery NDR Rescue",
+    category: "AI & Automation",
+    year: "2026",
+    blurb:
+      "Multilingual delivery recovery agent for English, Hindi, Hinglish and Tamil, with customer confirmation, idempotent TMS write-backs and an operations takeover console.",
+    proof: "300-conversation evaluation · 100% outcome accuracy reported in project benchmark",
+    stack: ["Node.js", "JavaScript", "REST APIs", "Agent workflows", "Testing"],
+    previewImage: "/projects/archive/dellivery-ndr-rescue.svg",
+    previewAlt: "Dellivery NDR Rescue multilingual delivery recovery agent and operations console",
+    repo: "https://github.com/Nithesh7718/dellivery-ndr-rescue",
+  },
+  {
+    index: "06",
+    name: "HackerRank Orchestrate — Campaign Budget Agent",
+    category: "AI & Automation",
+    year: "2026",
+    blurb:
+      "Python decision agent that allocates campaign budgets using evidence retrieval, typed validation, deterministic checks and a separate evaluation pipeline.",
+    proof: "HackerRank Orchestrate · Rank #273 / 4,459 participants",
+    stack: ["Python", "LLM Agents", "Evidence Retrieval", "Validation", "Evaluation"],
+    previewImage: "/projects/archive/campaign-budget-agent.svg",
+    previewAlt: "Campaign Budget Agent decision pipeline and evidence validation preview",
+    repo: "https://github.com/Nithesh7718/campaign-budget-agent",
+  },
+  {
+    index: "06",
     name: "Telegram AI Day Planner (EDITH Calendar Automation)",
     category: "AI & Automation",
     year: "2026",
@@ -623,7 +648,7 @@ export const MORE_BUILDS: ArchiveBuild[] = [
     previewAlt: "Telegram AI Day Planner deduplication and Google Calendar workflow preview",
   },
   {
-    index: "06",
+    index: "07",
     name: "EDITH Multimodal Voice Assistant (EDITH-J)",
     category: "AI & Automation",
     year: "2026",
@@ -634,18 +659,6 @@ export const MORE_BUILDS: ArchiveBuild[] = [
     previewImage: "/projects/archive/edith-j.svg",
     previewAlt: "EDITH multimodal voice assistant and REST intent router preview",
     repo: "https://github.com/EE-IT-B-batch1/EDITH-J",
-  },
-  {
-    index: "07",
-    name: "DocSense Document Intelligence",
-    category: "AI & Automation",
-    year: "2026",
-    blurb:
-      "RAG with vector search and FastAPI for source-backed passage retrieval; Indian patent application 202641129116 filed.",
-    proof: "Patent App 202641129116/IPINDIA",
-    stack: ["Python", "RAG", "Vector Search", "FastAPI"],
-    previewImage: "/projects/archive/docsense.svg",
-    previewAlt: "DocSense RAG passage retrieval and citation graph preview",
   },
   {
     index: "08",
@@ -737,8 +750,8 @@ export const STACK_GROUPS: StackGroup[] = [
 export const CREDENTIALS_HEADLINES: CredentialHeadline[] = [
   {
     value: "3",
-    label: "Patent applications filed",
-    detail: "DocSense, EDITH & WebEDX (IPINDIA)",
+    label: "Patent applications listed",
+    detail: "DocSense (co-author) · EDITH & WebEDX (see filing records)",
   },
   {
     value: "2",
@@ -748,18 +761,18 @@ export const CREDENTIALS_HEADLINES: CredentialHeadline[] = [
   {
     value: "Top 2%",
     label: "NPTEL Cloud Computing",
-    detail: "93% Elite + Gold · IIT Kharagpur (of 46,098)",
+    detail: "Elite + Gold · IIT Kharagpur",
   },
 ];
 
 export const CREDENTIALS_TIMELINE: CredentialEntry[] = [
   {
     kind: "Patent Application",
-    title: "DocSense — AI-Powered Document Intelligence Using RAG",
+    title: "DocSense — AI-Powered Document Intelligence Using RAG (Patent Application)",
     issuer: "Indian Patent Office (IPINDIA) · Application Filed",
     date: "29 Oct 2026",
     reference: "202641129116/IPINDIA",
-    detail: "Patent application filed for source-backed vector passage retrieval architecture.",
+    detail: "Listed as a co-author on the patent application. I did not develop or contribute to the DocSense project itself.",
   },
   {
     kind: "Honor",
